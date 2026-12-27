@@ -180,3 +180,12 @@ To run this project locally and connect to a cloud hosted Neo4j instance:
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Project_page-efc04b?style=for-the-badge&logo=huggingface)](https://huggingface.co/spaces/BukhariLab/KG4Bio) [Bukhari Lab Research Atlas](https://huggingface.co/spaces/BukhariLab/ResearchAtlas) · [Lab portfolio](https://github.com/bukharilab)
 
 **Trustworthy AI by Design — from data to deployment and beyond.**
+
+## Explore this research
+
+<a href="https://huggingface.co/spaces/BukhariLab/KG4Bio"><img src="https://github.com/bukharilab/bukharilab/raw/refs/heads/main/research-logo-KG4Bio.svg" width="250" alt="KG4Bio project identity"></a>
+
+[![Hugging Face project](https://img.shields.io/badge/Hugging_Face-Project-DBA238?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/BukhariLab/KG4Bio) [![Research Atlas](https://img.shields.io/badge/Research-Atlas-1D6670?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/BukhariLab/ResearchAtlas)
+
+- [Open-access paper](https://journals.flvc.org/FLAIRS/article/download/135605/139979/260493#page=1)
+- [![YouTube](https://img.shields.io/badge/Watch-YouTube-BB2020?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=KL_SCJvpprY) [Related talk: Enhancing Biomedical Semantic Annotation through Knowledge Graphs](https://www.youtube.com/watch?v=KL_SCJvpprY)
